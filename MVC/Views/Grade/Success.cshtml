@@ -1,0 +1,17 @@
+﻿@model MVC.Models.GradeModel
+
+@{
+    ViewData["Title"] = "Grade Added";
+}
+
+<h2>Grade Added Successfully!</h2>
+
+<div>
+    <h4>Grade Details:</h4>
+    <hr />
+    <p><strong>Student Name:</strong> @Model.StudentName</p>
+    <p><strong>Subject:</strong> @Model.Subject</p>
+    <p><strong>Score:</strong> @Model.Score</p>
+</div>
+
+<a asp-controller="Grade" asp-action="Create">Add Another Grade</a>
