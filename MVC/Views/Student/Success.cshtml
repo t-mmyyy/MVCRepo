@@ -1,0 +1,18 @@
+@model MVC.Models.StudentModel
+
+@{
+    ViewData["Title"] = "Student Added";
+}
+
+<h2>Student Added Successfully!</h2>
+
+<div>
+    <h4>Student Details:</h4>
+    <hr />
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Student ID:</strong> @Model.StudentId</p>
+    <p><strong>Year:</strong> @Model.Year</p>
+    <p><strong>Section:</strong> @Model.Section</p>
+</div>
+
+<a asp-controller="Student" asp-action="Create">Add Another Student</a>
