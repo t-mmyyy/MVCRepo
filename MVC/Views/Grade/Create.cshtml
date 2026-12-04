@@ -1,0 +1,28 @@
+﻿@model MVC.Models.GradeModel
+
+@{
+    ViewData["Title"] = "Add Grade";
+}
+
+<h2>Add Grade</h2>
+
+<form asp-controller="Grade" asp-action="Create" method="post">
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div>
+        <label asp-for="StudentName">Student Name:</label>
+        <input asp-for="StudentName" class="form-control" />
+    </div>
+
+    <div>
+        <label asp-for="Subject">Subject:</label>
+        <input asp-for="Subject" class="form-control" />
+    </div>
+
+    <div>
+        <label asp-for="Score">Score (0-100):</label>
+        <input asp-for="Score" type="number" class="form-control" />
+    </div>
+
+    <button type="submit">Submit Grade</button>
+</form>
